@@ -1,0 +1,6 @@
+p{
+    transition: all 1s 0s;
+}
+p:hover{
+    color: blue;
+}
